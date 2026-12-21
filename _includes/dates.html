@@ -5,7 +5,7 @@
             <div class="lines">
                 {% for d in site.data.important_dates %}
                 <div class="dot"></div>
-                <div class="line"></div>
+                {% unless forloop.last %}<div class="line"></div>{% endunless %}
                 {% endfor %}
             </div>
             <div class="cards">

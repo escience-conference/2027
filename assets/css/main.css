@@ -3141,15 +3141,24 @@ fieldset[disabled] .btn-template-primary.active {
 }
 
 #copyright {
-	background: #333;
+	background: #0F204B; /* Alaska flag blue, same as the header band */
 	color: #ccc;
-	padding: 50px 0;
+	padding: 20px 0 19px; /* 28px line + padding = 67px, the header band height */
 	font-size: 12px;
 	line-height: 28px;
 }
 
 #copyright p {
 	margin: 0;
+}
+
+/* vertically centre the copyright text and the LinkedIn icon in the band */
+@media (min-width: 992px) {
+	#copyright .col-md-12 {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
 }
 
 @media (max-width: 991px) {
@@ -3701,9 +3710,36 @@ fieldset[disabled] .btn-template-primary.active {
 }
 
 .navbar-default {
-	background-color: #3E1E45;
+	background-color: #0F204B; /* Alaska flag blue */
 	border-color: #cccccc;
 	border-bottom: none;
+}
+
+/* Big Dipper + North Star (Alaska flag), in the band's left margin beside the logo.
+   Only shown when the margin outside the 1170px container is wide enough to hold it. */
+.navbar-default .alaska-stars {
+	display: none;
+	position: absolute;
+	top: 28px; /* vertical centre of the logo */
+	right: calc(50% + 585px + 16px);
+	height: 50px;
+	transform: translateY(-50%);
+	pointer-events: none;
+}
+
+@media (min-width: 1400px) {
+	.navbar-default .alaska-stars {
+		display: block;
+	}
+}
+
+/* header tabs switched off in _data/main.yml: same look, but not a link (no hover effect) */
+#navbar .navbar-nav>li.nolink>a,
+#navbar .navbar-nav>li.nolink>a:hover,
+#navbar .navbar-nav>li.nolink>a:focus {
+	color: #fff;
+	background-color: transparent;
+	cursor: default;
 }
 
 .navbar-default .navbar-brand {

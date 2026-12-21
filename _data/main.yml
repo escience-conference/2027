@@ -1,16 +1,16 @@
-edition: 22nd # conference edition
+edition: 23rd # conference edition
 
 theme: Democratizing Science
 
-logo: escience-logo-all-white.png       # conference logo (for menu in header bar / replaces theme)
-logo-lg: escience-dark-logo.png # conference logo (for homepage only)
+logo: escience-27-logo-all-white.png       # conference logo (for menu in header bar / replaces theme)
+logo-lg: escience-27-dark-logo.png # conference logo (for homepage only)
 
-dates: September 28-October 2, 2026 # conference dates
+dates: September 28-October 1, 2027 # conference dates
 
-location: Naples, Italy # conference location
+location: Anchorage, Alaska, USA # conference location
 
 description: >
-  IEEE eScience 2026 brings together leading interdisciplinary research communities, developers, and users of eScience
+  IEEE eScience 2027 brings together leading interdisciplinary research communities, developers, and users of eScience
   applications and enabling IT technologies. The objective of the eScience Conference is to promote and encourage all
   aspects of eScience and its associated technologies, applications, algorithms, and tools with a strong focus on
   practical solutions and challenges. The eScience conference interprets eScience in its broadest meaning that enables
@@ -18,48 +18,59 @@ description: >
   areas in physics and earth sciences to more recent fields such as social sciences, arts and humanities, and
   artificial intelligence for a wide variety of target architectures, including HPC, cloud, and IoT infrastructures.
   <br/><br />
-  The 22nd IEEE International Conference on eScience is co-located with the 7th <a href="https://www.theglobalresearchplatform.net">Global Research Platform Workshop</a> (7GRP). 
-  Both audiences share common interests, content, and culture. Co-location provides attendees with the option
-  to register for both events.
-  <br/><br />
-  <strong>Photos taken during IEEE eScience 2026 are available here.</strong></a>
-  <ul>
-      <li><a href="https://drive.google.com/drive/folders/1wuzcvBXmKkmF8r_5HzZZkOp_qisso-cB?usp=sharing" target="_blank">September 28</a></li>
-      <li><a href="https://drive.google.com/drive/folders/1RteQseXzdfAAPd4PrBE6AXTdDQW8TZeA?usp=sharing" target="_blank">September 29</a></li>
-      <li><a href="https://drive.google.com/drive/folders/1s58EpLm2AtPncQAgeqC_WwPZo5vZgBeh?usp=sharing" target="_blank">September 30</a></li>
-      <li><a href="https://drive.google.com/drive/folders/1ghqvHXY9SNcfBpD5jYERcX6F46oWZhl7?usp=sharing" target="_blank">October 1</a></li>
-      <li><a href="https://drive.google.com/drive/folders/19PMJV7Yk_DO_NVybDGoTeCelf0t7bNGu?usp=sharing" target="_blank">Social Dinner & Awards</a></li>
-      <li><a href="https://drive.google.com/drive/folders/1bF2hiK0L4S7rW534lZyAQosHITpr0Kdx?usp=sharing" target="_blank">October 2</a></li>
-      <li><a href="https://drive.google.com/drive/folders/1Y-m9o2CN8Xp5eXB7O1K6pKCdjfP-_U7r?usp=sharing" target="_blank"><strong>Share your photos with the community.</strong></a>
-      </ br>Drop here your photos to share your favourite conference and social events moments during IEEE eScience 2026.</li
-  </ul>
-  <br/>If you appear in a published photo and would prefer to have it removed, please contact the Organizing Committee, indicating the relevant picture, and we will arrange its removal.
+# The 23rd IEEE International Conference on eScience is co-located with the 7th <a href="https://www.theglobalresearchplatform.net">Global Research Platform Workshop</a> (7GRP). 
+# Both audiences share common interests, content, and culture. Co-location provides attendees with the option
+# to register for both events.
+# <br/><br />
+# <strong>Photos taken during IEEE eScience 2027 are available here.</strong></a>
+# <ul>
+#     <li><a href="https://drive.google.com/drive/folders/1wuzcvBXmKkmF8r_5HzZZkOp_qisso-cB?usp=sharing" target="_blank">September 28</a></li>
+#     <li><a href="https://drive.google.com/drive/folders/1RteQseXzdfAAPd4PrBE6AXTdDQW8TZeA?usp=sharing" target="_blank">September 29</a></li>
+#     <li><a href="https://drive.google.com/drive/folders/1s58EpLm2AtPncQAgeqC_WwPZo5vZgBeh?usp=sharing" target="_blank">September 30</a></li>
+#     <li><a href="https://drive.google.com/drive/folders/1ghqvHXY9SNcfBpD5jYERcX6F46oWZhl7?usp=sharing" target="_blank">October 1</a></li>
+#     <li><a href="https://drive.google.com/drive/folders/19PMJV7Yk_DO_NVybDGoTeCelf0t7bNGu?usp=sharing" target="_blank">Social Dinner & Awards</a></li>
+#     <li><a href="https://drive.google.com/drive/folders/1bF2hiK0L4S7rW534lZyAQosHITpr0Kdx?usp=sharing" target="_blank">October 2</a></li>
+#     <li><a href="https://drive.google.com/drive/folders/1Y-m9o2CN8Xp5eXB7O1K6pKCdjfP-_U7r?usp=sharing" target="_blank"><strong>Share your photos with the community.</strong></a>
+#     </ br>Drop here your photos to share your favourite conference and social events moments during IEEE eScience 2027.</li>
+# </ul>
+# <br/>If you appear in a published photo and would prefer to have it removed, please contact the Organizing Committee, indicating the relevant picture, and we will arrange its removal.
 
-# visibility of contents in the website
+# header menu switches: true = clickable link, false = not a link
+# the 8 tabs (Register, Calls, Program, Travel, Committees, Sponsorship, Media, About) are always shown;
+# entries inside a dropdown that are false are left out, and a dropdown with none on does not open
 contents:
-  calls:
-    papers: true
-    workshops: true
-    tutorials: true
-    posters: true
-    invited: true
-  program:
-    timetable: true
-    keynotes: true
-    workshops: true
-    tutorials: true
+  calls:                  # "Calls" dropdown
+    papers: false
+    workshops: false
+    tutorials: false
+    posters: false
+    invited: false
+  program:                # "Program" dropdown
+    timetable: false
+    keynotes: false
+    workshops: false
+    tutorials: false
     panel: false
     studentprogram: false
-    invited: true
-  meeting:
-    registration: true
-    venue: true
-    lodging: true
+    invited: false
+    papers: false          # accepted papers list
+    posters: false         # accepted posters list
+  meeting:                # "Travel" dropdown, plus the Register button
+    registration: false   # orange "Register >" button
+    venue: false
+    guidedtour: false
+    lodging: false
+    aboutcity: false       # "About Naples" page
+    travelinfo: false      # "Travel Information" page
     thingstodo: false
     virtual: false
     quickstart: false
-  committees:
-    organizers: true
-    pc: true
-    volunteers: true
+  committees:             # "Committees" dropdown
+    organizers: false
+    pc: false
+    volunteers: false
+    steering: false        # Steering Committee (eScience series About page)
+  sponsorship: true       # "Sponsorship" link
+  media: false             # "Media" link
+  about: true             # "About" link (eScience series About page)
 

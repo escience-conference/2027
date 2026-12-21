@@ -1,24 +1,24 @@
-- type: Workshop Submissions
-  date: Monday, March 23, 2026
+# - type: Workshop Submissions
+#   date: Monday, March 23, 2026
 
-- type: Tutorial Submissions
-  date: Monday, May 4, 2026
+# - type: Tutorial Submissions
+#   date: Monday, May 4, 2026
 
-- type: Paper Submissions
-  date: <del>Monday, May 18, 2026 Monday, June 1, 2026</del> Tuesday, June 9, 2026
+# - type: Paper Submissions
+#   date: <del>Monday, May 18, 2026 Monday, June 1, 2026</del> Tuesday, June 9, 2026
 
-- type: Paper Notification
-  date: Thursday, July 16, 2026
+# - type: Paper Notification
+#   date: Thursday, July 16, 2026
 
-- type: Poster Submissions
-  date: Monday, July 27, 2026
+# - type: Poster Submissions
+#   date: Monday, July 27, 2026
 
-- type: Camera Ready
-  date: Friday, August 7, 2026
+# - type: Camera Ready
+#   date: Friday, August 7, 2026
 
-- type: Early Bird Registration
-  date: Friday, August 7, 2026
+# - type: Early Bird Registration
+#   date: Friday, August 7, 2026
 
 - type: Conference
-  date: September 28-October 2, 2026
+  date: September 28-October 1, 2027
 

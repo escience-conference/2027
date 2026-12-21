@@ -1,5 +1,6 @@
 <header class=navbar-affixed-top data-spy=affix data-offset-top=62>
     <div class="navbar navbar-default yamm" role=navigation id=navbar>
+        <img class="alaska-stars" src="{{ site.baseurl }}/images/alaska-stars.svg" alt="" aria-hidden="true">
         <div class=container>
             <div class=navbar-header>
                 <a class="navbar-brand home" href="{{ site.baseurl }}/" />
@@ -21,11 +22,23 @@
             </div>
             <div class="navbar-collapse collapse" id=navigation>
                 <ul class="nav navbar-nav navbar-right">
+                    {% comment %} The 8 tabs (Register, Calls, Program, Travel, Committees, Sponsorship, Media, About)
+                       are always shown. Switches live in _data/main.yml under "contents": a tab that is switched
+                       off stays visible but is not a link; dropdown entries that are switched off are left out,
+                       and a dropdown with no entries switched on does not open. {% endcomment %}
+                    {% assign c = site.data.main.contents %}
 
+                    {% if c.meeting.registration %}
                     <li class="dropdown">
                         <a href="{{ site.baseurl }}/registration" class=dropdown-toggle style="background-color: #fff; border-radius: .5em; color: #f06236">Register ></a>
                     </li>
+                    {% else %}
+                    <li class="dropdown nolink">
+                        <a aria-disabled="true" class=dropdown-toggle style="background-color: #fff; border-radius: .5em; color: #f06236">Register ></a>
+                    </li>
+                    {% endif %}
 
+                    {% if c.calls.papers or c.calls.workshops or c.calls.tutorials or c.calls.posters or c.calls.invited %}
                     <li class="dropdown use-yamm yamm-fw">
                         <a href=# class=dropdown-toggle data-toggle=dropdown role=button aria-haspopup=true
                             aria-expanded=false>Calls <span class=caret></span></a>
@@ -54,6 +67,10 @@
                             </li>
                         </ul>
                     </li>
+                    {% else %}
+                    <li class="dropdown nolink"><a aria-disabled="true" class=dropdown-toggle>Calls <span class=caret></span></a></li>
+                    {% endif %}
+                    {% if c.program.timetable or c.program.keynotes or c.program.workshops or c.program.tutorials or c.program.panel or c.program.studentprogram or c.program.invited or c.program.papers or c.program.posters %}
                     <li class="dropdown use-yamm yamm-fw">
                         <a href=# class=dropdown-toggle data-toggle=dropdown role=button aria-haspopup=true
                             aria-expanded=false>Program <span class=caret></span></a>
@@ -82,13 +99,21 @@
                                         {% if site.data.main.contents.program.invited %}
                                         <li><a href="{{ site.baseurl }}/invited">Invited Speakers</a></li>
                                         {% endif %}
+                                        {% if site.data.main.contents.program.papers %}
                                         <li><a href="{{ site.baseurl }}/papers">Papers</a></li>
+                                        {% endif %}
+                                        {% if site.data.main.contents.program.posters %}
                                         <li><a href="{{ site.baseurl }}/posters">Posters</a></li>
+                                        {% endif %}
                                     </ul>
                                 </div>
                             </li>
                         </ul>
                     </li>
+                    {% else %}
+                    <li class="dropdown nolink"><a aria-disabled="true" class=dropdown-toggle>Program <span class=caret></span></a></li>
+                    {% endif %}
+                    {% if c.meeting.venue or c.meeting.guidedtour or c.meeting.lodging or c.meeting.aboutcity or c.meeting.travelinfo or c.meeting.thingstodo or c.meeting.virtual or c.meeting.quickstart %}
                     <li class="dropdown use-yamm yamm-fw">
                                             <a href=# class=dropdown-toggle data-toggle=dropdown role=button aria-haspopup=true
                                                 aria-expanded=false>Travel <span class=caret></span></a>
@@ -99,7 +124,9 @@
                                                             {% if site.data.main.contents.meeting.venue %}
                                                             <li><a href="{{ site.baseurl }}/venue">Venue</a></li>
                                                             {% endif %}
+                                                            {% if site.data.main.contents.meeting.guidedtour %}
                                                             <li><a href="{{ site.baseurl }}/guided-tour">Guided Tour</a></li>
+                                                            {% endif %}
                                                             <!--{% if site.data.main.contents.meeting.registration %}
                                                              <li><a href="{{ site.baseurl }}/registration">Registration</a></li>
                                                             {% endif %} -->
@@ -107,8 +134,12 @@
                                                             <li><a href="{{ site.baseurl }}/accommodation">Accommodation</a></li>
                                                             {% endif %}
                                                             <!--<a href="{{ site.baseurl }}/limassol">About Limassol</a></li>-->
+                                                            {% if site.data.main.contents.meeting.aboutcity %}
                                                             <li><a href="{{ site.baseurl }}/about-naples">About Naples</a></li>
+                                                            {% endif %}
+                                                            {% if site.data.main.contents.meeting.travelinfo %}
                                                             <li><a href="{{ site.baseurl }}/travel-information">Travel Information</a></li>
+                                                            {% endif %}
                                                             <!--<li><a href="{{ site.baseurl }}/visa">Visa Information</a></li>-->
                                                             {% if site.data.main.contents.meeting.thingstodo %}
                                                             <li><a href="{{ site.baseurl }}/thingstodo">Things to do</a></li>
@@ -124,6 +155,10 @@
                                                 </li>
                                             </ul>
                                         </li>
+                    {% else %}
+                    <li class="dropdown nolink"><a aria-disabled="true" class=dropdown-toggle>Travel <span class=caret></span></a></li>
+                    {% endif %}
+                    {% if c.committees.organizers or c.committees.pc or c.committees.volunteers or c.committees.steering %}
                     <li class="dropdown use-yamm yamm-fw">
                         <a href=# class=dropdown-toggle data-toggle=dropdown role=button aria-haspopup=true
                             aria-expanded=false>Committees <span class=caret></span></a>
@@ -140,22 +175,41 @@
                                         {% if site.data.main.contents.committees.volunteers %}
                                         <li><a href="{{ site.baseurl }}/volunteers">Volunteer Staff</a></li>
                                         {% endif %}
+                                        {% if site.data.main.contents.committees.steering %}
                                         <li><a href="/about/#steering-committee">Steering Committee</a></li>
+                                        {% endif %}
                                     </ul>
                                 </div>
                             </li>
                         </ul>
                     </li>
+                    {% else %}
+                    <li class="dropdown nolink"><a aria-disabled="true" class=dropdown-toggle>Committees <span class=caret></span></a></li>
+                    {% endif %}
                     <!-- <li class="dropdown">
                         <a href="{{ site.baseurl }}/students" class=dropdown-toggle target="_blank">Students</a>
                     </li> -->
+                    {% if c.sponsorship %}
                     <li class="dropdown">
                         <a href="{{ site.baseurl }}/sponsorship" class=dropdown-toggle target="_blank">Sponsorship</a>
-                    </li><li class="dropdown">
+                    </li>
+                    {% else %}
+                    <li class="dropdown nolink"><a aria-disabled="true" class=dropdown-toggle>Sponsorship</a></li>
+                    {% endif %}
+                    {% if c.media %}
+                    <li class="dropdown">
                         <a href="{{ site.baseurl }}/media" class=dropdown-toggle target="_blank">Media</a>
-                    </li><li class="dropdown">
+                    </li>
+                    {% else %}
+                    <li class="dropdown nolink"><a aria-disabled="true" class=dropdown-toggle>Media</a></li>
+                    {% endif %}
+                    {% if c.about %}
+                    <li class="dropdown">
                     <a href="/about" class=dropdown-toggle target="_blank">About</a>
-                </li>
+                    </li>
+                    {% else %}
+                    <li class="dropdown nolink"><a aria-disabled="true" class=dropdown-toggle>About</a></li>
+                    {% endif %}
                 </ul>
             </div>
         </div>
